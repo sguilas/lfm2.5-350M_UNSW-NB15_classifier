@@ -2,7 +2,7 @@
 Link to classifier on hugging face
 model and weights stored on
 ****************************************************************
-sguilas/unsw_nb15_classifier
+[sguilas/unsw_nb15_classifier](https://huggingface.co/sguilas/unsw_nb15_classifier/tree/main)
 ****************************************************************
 
 Local test results on 200 flows from Balanced 30k UNSW NB15:
